@@ -1,0 +1,7 @@
+{
+  "name": "Project Nexus - Consultantech Fusions",
+  "description": "An offline-first Contact Intelligence Hub to import, analyze, visualize, and export contacts using a futuristic UI.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
